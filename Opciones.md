@@ -1,5 +1,7 @@
 # ⚙️ Opciones
 
+> 🇪🇸🇺🇸 **Idioma:** el launcher está en español e inglés. Cámbialo con la bandera de arriba a la derecha; la primera vez se elige según el idioma del sistema.
+
 ## ISO y BIOS
 - **Imagen del juego:** `.cue`, `.bin`, `.chd`, `.iso`… (la carpeta `game/` se detecta sola).
 - **BIOS:** OpenBIOS (integrada) o la de tu consola. **Cargar BIOS nueva…** copia un archivo de 512 KB a `bios/`.

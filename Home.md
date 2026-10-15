@@ -21,7 +21,7 @@ Lleva dentro el emulador **SwanStation** (núcleo libretro), así que no hay ven
 
 ## Versión del juego
 
-Todas las versiones de *Tenchu 2* arrancan, pero las mejoras que modifican el juego (cámara libre, movimiento 360°, fijar enemigo y bloqueo en guardia) están hechas para la **versión española, SLES-02465**. La pantalla panorámica 16:9 funciona con las versiones de España, Europa, EE. UU. y Japón.
+Todas las versiones de *Tenchu 2* arrancan, pero las mejoras que modifican el juego (cámara libre, movimiento 360°, fijar enemigo y bloqueo en guardia) funcionan con las versiones de **España (SLES-02465)**, **EE. UU. (SLUS-00939)** y **Japón (SLPS-03040)**. La pantalla panorámica 16:9 funciona con las versiones de España, Europa, EE. UU. y Japón.
 
 ## Enlaces
 

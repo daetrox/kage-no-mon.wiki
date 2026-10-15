@@ -1,6 +1,6 @@
 # 🎥 Cámara libre y combate
 
-Estas mejoras modifican el juego en memoria y están hechas para la **versión española (SLES-02465)**. No están disponibles en el [[modo hardcore|Logros y modo hardcore]].
+Estas mejoras modifican el juego en memoria y funcionan con las versiones de **España (SLES-02465)**, **EE. UU. (SLUS-00939)** y **Japón (SLPS-03040)**. No están disponibles en el [[modo hardcore|Logros y modo hardcore]].
 
 ## Cámara libre
 
